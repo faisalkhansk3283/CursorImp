@@ -1,9 +1,0 @@
----
-pid: 40260
-cwd: |
-  C:\Users\juver
----
-
-
-
-PS C:\Users\juver>
