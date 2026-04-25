@@ -1,0 +1,9 @@
+---
+pid: 28560
+cwd: |
+  C:\Users\juver
+---
+y CRLF the next time Git touches it
+warning: in the working copy of '.venv/Lib/site-packages/pip/__pip-runner__.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.venv/Lib/site-packages/pip/_internal/__init__.py', LF will be replaced by CRLF the next time Git touches it
+warning: in

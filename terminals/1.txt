@@ -1,0 +1,6 @@
+---
+pid: 36116
+cwd: |
+  C:\Users\juver
+---
+PS C:\Users\juver>
